@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elizabeth Rueda | Frontend & AI Prompt Engineer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <button class="menu-toggle" id="menuToggle">
+        <i class="fas fa-bars"></i>
+    </button>
+
+    <nav class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <span class="logo">ER</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#inicio" class="active"><i class="fas fa-home"></i> Inicio</a></li>
+            <li><a href="#conocimientos"><i class="fas fa-brain"></i> Mis Conocimientos</a></li>
+            <li><a href="#disenos"><i class="fas fa-swatchbook"></i> Mis Diseños</a></li>
+            <li><a href="#contacto"><i class="fas fa-envelope"></i> Contactame</a></li>
+        </ul>
+        <div class="sidebar-footer">
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-x-twitter"></i></a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <section id="inicio" class="section hero">
+            <div class="hero-content">
+                <span class="badge">Disponible para proyectos</span>
+                <h1>Elizabeth Rueda</h1>
+                <h2>Especialista en <span class="highlight-green">Frontend</span> & <span class="highlight-yellow">Prompt Engineering</span></h2>
+                <p>Diseño experiencias digitales que combinan la potencia de la Inteligencia Artificial con interfaces intuitivas y estéticas.</p>
+                <div class="cta-group">
+                    <a href="#disenos" class="btn btn-primary">Ver Portafolio</a>
+                    <a href="#contacto" class="btn btn-outline">Hablemos</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="conocimientos" class="section">
+            <h2 class="section-title">Mis Conocimientos</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <i class="fas fa-code"></i>
+                    <h3>Desarrollo Frontend</h3>
+                    <p>Arquitectura de componentes, diseño responsive y optimización de rendimiento web.</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-microchip"></i>
+                    <h3>Prompt Engineering</h3>
+                    <p>Diseño de instrucciones avanzadas para modelos de lenguaje (LLMs) y automatización de flujos con IA.</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-terminal"></i>
+                    <h3>Lógica de Programación</h3>
+                    <p>Escritura de código limpio, mantenible y eficiente bajo estándares modernos.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="disenos" class="section">
+            <h2 class="section-title">Mis Diseños</h2>
+            <div class="projects-grid">
+                <article class="project-card">
+                    <div class="project-img" style="background-color: #e8f5e9;"></div>
+                    <div class="project-info">
+                        <h3>Lumina AI Interface</h3>
+                        <p>Diseño de un dashboard minimalista para la gestión de prompts empresariales.</p>
+                        <button class="btn-more">Explorar proyecto</button>
+                    </div>
+                </article>
+                <article class="project-card">
+                    <div class="project-img" style="background-color: #fffde7;"></div>
+                    <div class="project-info">
+                        <h3>Pastel Shop E-commerce</h3>
+                        <p>Tienda online con enfoque en UX y micro-interacciones suaves.</p>
+                        <button class="btn-more">Explorar proyecto</button>
+                    </div>
+                </article>
+                <article class="project-card">
+                    <div class="project-img" style="background-color: #f5f5f5;"></div>
+                    <div class="project-info">
+                        <h3>SecureAuth UI</h3>
+                        <p>Interfaz de seguridad centrada en el usuario para sistemas de autenticación.</p>
+                        <button class="btn-more">Explorar proyecto</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="contacto" class="section">
+            <h2 class="section-title">Contáctame</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <p>¿Interesado en trabajar juntos? Envíame un mensaje.</p>
+                    <div class="info-link">
+                        <i class="fas fa-phone"></i>
+                        <span>+57 310 000 0000</span>
+                    </div>
+                    <div class="info-link">
+                        <i class="fas fa-envelope"></i>
+                        <span>elizabeth.rueda@example.com</span>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <input type="text" placeholder="Tu nombre" required>
+                    <input type="email" placeholder="Tu correo electrónico" required>
+                    <textarea placeholder="¿En qué puedo ayudarte?" rows="4" required></textarea>
+                    <button type="submit" class="btn btn-submit">Enviar ahora</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+
+
+ssh-keygen -t ed25519 -C "elizabethrueda411@gmail.com" -f ~/.ssh/id_elizabeth
+
+</body>
+</html>
